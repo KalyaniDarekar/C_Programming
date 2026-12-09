@@ -17,7 +17,7 @@
 //     Description  :    Summation of each elemet in array
 //     Input        :    Array and its Length 
 //     Output       :    Dispaly sum
-//     Author       :    Tanisha Pramod Khandre
+//     Author       :     Darekar Kalyani Rajendra
 //     Date         :    09/12/2026
 // 
 ///////////////////////////////////////////////

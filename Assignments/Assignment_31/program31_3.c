@@ -18,7 +18,7 @@
 //     Description  :    return Difference between largest and smallest
 //     Input        :    Array and its Length 
 //     Output       :    int iDiff
-//     Author       :    Tanisha Pramod Khandre
+//     Author       :     Darekar Kalyani Rajendra
 //     Date         :    09/12/2026
 // 
 ///////////////////////////////////////////////

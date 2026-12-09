@@ -18,7 +18,7 @@
 //     Description  :    Retrun largest number
 //     Input        :    Array and its Length 
 //     Output       :    integer ilarg
-//     Author       :    Tanisha Pramod Khandre
+//     Author       :     Darekar Kalyani Rajendra
 //     Date         :    09/12/2026
 // 
 ///////////////////////////////////////////////
