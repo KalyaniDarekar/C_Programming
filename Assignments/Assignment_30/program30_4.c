@@ -20,7 +20,7 @@
 //     Description  :    Dispaly element from range
 //     Input        :    Array and its length  and range (start and end)
 //     Output       :    Display element
-//     Author       :    Tanisha Pramod Khandre
+//     Author       :    Darekar Kalyani Rajendra
 //     Date         :    09/12/2026
 // 
 ///////////////////////////////////////////////

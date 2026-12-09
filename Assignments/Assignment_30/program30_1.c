@@ -18,7 +18,7 @@
 //     Description  :    Check number is present or not
 //     Input        :    Array and its length and nUmber
 //     Output       :    bool bflage
-//     Author       :    Tanisha Pramod Khandre
+//     Author       :    Darekar Kalyani Rajendra
 //     Date         :    09/12/2026
 // 
 ///////////////////////////////////////////////

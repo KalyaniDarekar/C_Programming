@@ -20,7 +20,7 @@
 //     Description  :    Index of Last occerance
 //     Input        :    Array and its length and number
 //     Output       :    int iIndex
-//     Author       :    Tanisha Pramod Khandre
+//     Author       :    Darekar Kalyani Rajendra
 //     Date         :    09/12/2026
 // 
 ///////////////////////////////////////////////

@@ -18,7 +18,7 @@
 //     Description  :    Retrun product of odd number
 //     Input        :    Array and its Length 
 //     Output       :    Retuen Product
-//     Author       :    Tanisha Pramod Khandre
+//     Author       :    Darekar Kalyani Rajendra
 //     Date         :    09/12/2026
 // 
 ///////////////////////////////////////////////
