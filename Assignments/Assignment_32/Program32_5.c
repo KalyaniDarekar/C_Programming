@@ -1,6 +1,6 @@
 //////////////////////////////////////////////////
 //      
-//     Funtion name :    Maximum
+//     Funtion name :    Display
 //     Description  :    Display below pattern
 //     Input        :    5
 //     Output       :    a b c d e 
@@ -11,9 +11,8 @@
 
 #include<stdio.h>
 void Display()
-{   int i = 0;
-    printf("Enter number of elements : \n");
-    scanf("%d",&i);
+{   int i = 5;
+  
     int iNo = 0;
     char ch = '\0';
       for(iNo = 1,ch = 'a'; iNo<= i;iNo++,ch++)
