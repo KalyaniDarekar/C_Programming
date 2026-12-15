@@ -12,14 +12,15 @@
 #include<stdio.h>
 void Display()
 {
-   int iCnt = 0 , iNo = 5;
-  
-    for(iCnt = iNo ; iCnt >0 ; iCnt--)
-    {
-        printf("%d \t",iCnt);
-    } 
-}
+    static int x = 5 ;
 
+    if(x >= 1)
+    {
+        printf("%d\t",x);
+        x--;
+        Display();
+    }
+}
 int main()
 {
     Display();

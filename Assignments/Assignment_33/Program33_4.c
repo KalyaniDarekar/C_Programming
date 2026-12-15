@@ -10,17 +10,18 @@
 ///////////////////////////////////////////////
 
 #include<stdio.h>
-void Display(int i)
-{  
+void Display(int iNo)
+{
+    static int x = 1 ;
+    static char ch = 'A';
     
-    int iNo = 0;
-    char ch = '\0';
-      for(iNo = 1,ch = 'A'; iNo<= i;iNo++,ch++)
-      {
+    if(x <= iNo)
+    {
         printf("%c\t",ch);
-      }
-                
-        printf("\n\n");
+        ch++;
+        x++;
+        Display(iNo);
+    }
 }
       
 

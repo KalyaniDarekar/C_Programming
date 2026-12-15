@@ -12,13 +12,16 @@
 #include<stdio.h>
 void Display(int iNo)
 {
-   int iCnt = 0  ;
-    
-    for(iCnt = 1 ; iCnt <=iNo ; iCnt++)
+    static int x = 1 ;
+
+    if( x <= iNo)
     {
-        printf("%d \t",iCnt);
-    } 
+        printf("%d\t",x);
+        x++;
+        Display(iNo);
+    }
 }
+
 
 int main()
 {

@@ -12,12 +12,17 @@
 #include<stdio.h>
 int Fact(int iNo)
 {
-    int iFact = 1 , iCnt = 0;
-    for(iCnt = 1 ; iCnt <= iNo ; iCnt++)
+    static int iFact = 1 ;
+
+    if(iNo > 0)
     {
-        iFact = iFact * iCnt;
+        iFact = iFact*iNo ;
+        iNo--;
+        Fact(iNo);
     }
-    return iFact;
+
+    return iFact ;
+    
 }
 
 int main()

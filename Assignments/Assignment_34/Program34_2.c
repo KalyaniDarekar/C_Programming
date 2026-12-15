@@ -12,15 +12,20 @@
 #include<stdio.h>
 int Sum(int iNo)
 {
-    int iDigit = 0 , iSum = 0;
-    while(iNo != 0)
+    static int iSum = 0 ;
+    int iRem = 0 ;
+
+    if(iNo > 0)
     {
-        iDigit = iNo % 10;
-        iSum = iSum + iDigit;
-        iNo = iNo / 10;
+        iRem = iNo % 10 ;
+        iSum = iSum + iRem ;
+        iNo = iNo /10 ;
+        Sum(iNo);
     }
-    return iSum;
+
+    return iSum ;
 }
+
 
 int main()
 {

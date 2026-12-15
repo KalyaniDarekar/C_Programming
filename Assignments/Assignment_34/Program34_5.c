@@ -10,17 +10,24 @@
 ///////////////////////////////////////////////
 
 #include<stdio.h>
-int  Mult(int iNo)
+
+int Mult (int iNo)
 {
-     int iDigit = 0 , iSum = 1;
-    while(iNo != 0)
+    static int iprod = 1 ;
+    int iRem = 0 ;
+
+    if(iNo > 0)
     {
-        iDigit = iNo % 10;
-        iSum = iSum * iDigit;
-        iNo = iNo / 10;
+        iRem = iNo % 10 ;
+        iprod = iprod * iRem ;
+        iNo = iNo /10 ;
+
+        Mult(iNo);
     }
-    return iSum;
+
+    return iprod ;
 }
+
 int main()
 {
     int iValue = 0 ,iRet = 0;

@@ -12,13 +12,16 @@
 #include<stdio.h>
 int Strlen(char *str)
 {
-    int iCnt = 0;
-    while(*str != '\0')
+    static int iCount = 0 ;
+
+    if(*str != '\0')
     {
-        iCnt++;
-        str++;
+        iCount++ ;
+        str++ ;
+        Strlen(str);
     }
-    return iCnt;
+
+    return iCount ;
 }
 
 int main()

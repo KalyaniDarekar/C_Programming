@@ -10,15 +10,17 @@
 ///////////////////////////////////////////////
 
 #include<stdio.h>
-void Display(int iNo)
+void Display(int iNo )
 {
-   int iCnt = 0 ;
-    for(iCnt = 1 ; iCnt <= iNo ; iCnt++)
+    static int x = 1 ;
+
+    if( x <= iNo)
     {
         printf("*\t");
-    } 
+        x++;
+        Display(iNo);
+    }
 }
-
 int main()
 { 
     int iValue = 0;

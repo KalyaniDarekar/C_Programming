@@ -11,16 +11,16 @@
 
 #include<stdio.h>
 void Display()
-{   int i = 5;
-    
-    int iNo = 0;
-    char ch = '\0';
-      for(iNo = 1,ch = 'A'; iNo<= i;iNo++,ch++)
-      {
+{
+    static char ch = 'A';
+
+    if(ch <= 'F')
+    {
         printf("%c\t",ch);
-      }
-                
-        printf("\n\n");
+        ch++;
+        Display();
+
+    }
 }
       
 
