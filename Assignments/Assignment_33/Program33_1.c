@@ -22,7 +22,7 @@ void Display(int iNo)
 int main()
 { 
     int iValue = 0;
-    printf("Enter number of elements : \n");
+    printf("Enter Value: \n");
     scanf("%d",&iValue);
     Display(iValue);
     return 0;
